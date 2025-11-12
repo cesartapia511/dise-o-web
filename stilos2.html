@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejercicio con estilo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+    <style>
+          .mi-estilo{
+        color: blue;
+        background-color: yellow;
+    }   
+    #otro-estilo{
+        color: red;
+        background-color: aqua;
+    }
+    .mi-fondo{
+        color: blueviolet;
+    }
+    .mi-fuente{ background-color: brown; }
+   p strong{   color: blue;}
+   strong{ color: green;}
+   
+   ol > li { color: orange;}
+   ul li { color: teal;}
+   article > p {color: blue;}
+   p + p  { background-color: yellow;}
+   p ~ span { text-decoration: underline;}
+   a[target="_blank"] { color: red; }
+   a[href$=".com"] {text-decoration: overline;}
+   p{ font-family: 'Lilita One';
+    font-size: 20px;
+    text-align: justify;
+    text-transform: capitalize;
+   }
+    </style>
+    <link rel="stylesheet" href="codigos css/codigo.css">
+    
+</head>
+<body style="font-family: Lilita One;">
+  <p class="mi-estilo"> texto ejemplo</p>
+  <p id="otro-estilo"> texto ejemplo</p>
+  <p class="mi-fondo mi-fuente"> texto ejemplo</p>
+  <p class="mi-fuente"> texto ejemplo</p>
+  <p> texto ejemplo</p>
+
+
+
+
+  <p> Este es un parrafo de ejemplo <strong> para el ejercicio con estilo.</strong> </p>
+     Este es un parrafo de ejemplo <strong> para el ejercicio con estilo.</strong>
+
+
+
+        <ol>
+        <li> compilados
+            <ul>
+                <li>c</li>
+                <li>c#</li>
+                <li>c++</li>
+            </ul>
+        </li>
+        <li>java</li>
+        <li>python</li>
+    </ol>
+    <ul>
+        <li> intem 1</li>
+        <li> intem 2</li>
+        <li> intem 3</li>
+    </ul>
+
+
+     <p> texto dentro de articuloo</p>
+     <p> texto dentro de articuloo</p>
+     <span> texto dentro de un articulo</span>
+     <span> texto dentro de articulo</span>
+     <article>
+        <p> texto dentro de article</p>
+        <div>
+            <p>  texto dentro de div</p>
+            </div>
+            <br> <input type "email">ingresa tu email</input> </br> 
+             <br><a href="https://www.gooogle.com" target="_blank">enlace a google</a> </br>
+           <br> <a href="https://www.faceebook.org" target="_parent">enlace a facebook</a></br> 
+           <br> <a href="https://www.tiktook.gob" target="_self">enlace a tiktok</a> </br> 
+           <br> <a href="https://www.instagraam.com" target="_top">enlace a instagram</a></br> 
+            
+            
+    </article>
+</body>
+</html>

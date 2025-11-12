@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>CESAR CORPS</title>
+    <style>
+            font-size: 100%;
+    --color-base: #202122;
+    --color-base-fixed: #202122;
+    --color-base--hover: #404244;
+    --color-emphasized: #101418;
+    --color-subtle: #54595d;
+    --color-placeholder: #72777d;
+    --color-disabled: #a2a9b1;
+    --color-disabled-emphasized: #a2a9b1;
+    --color-inverted: #fff;
+    --color-inverted-fixed: #fff;
+    --color-progressive: #36c;
+    --color-progressive--hover: #3056a9;
+    --color-progressive--active: #233566;
+    --color-progressive--focus: #36c;
+    --color-destructive: #bf3c2c;
+    --color-destructive--hover: #9f3526;
+    --color-destructive--active: #612419;
+    --color-destructive--focus: #36c;
+    --color-visited: #6a60b0;
+    --color-visited--hover: #534fa3;
+    --color-visited--active: #353262;
+    --color-destructive--visited: #9f5555;
+    --color-destructive--visited--hover: #854848;
+    --color-destructive--visited--active: #512e2e;
+    --color-error: #bf3c2c;
+    --color-error--hover: #9f3526;
+    --color-error--active: #612419;
+    --color-warning: #886425;
+    --color-success: #177860;
+    --color-notice: #404244;
+    --color-icon-error: #f54739;
+    --color-icon-warning: #ab7f2a;
+    --color-icon-success: #099979;
+    --color-icon-notice: #72777d;
+    --color-content-added: #006400;
+    --color-content-removed: #8b0000;
+    --filter-invert-icon: 0;
+    --filter-invert-primary-button-icon: 1;
+    --box-shadow-color-base: #a2a9b1;
+    --box-shadow-color-progressive--active: #233566;
+    --box-shadow-color-progressive--focus: #36c;
+    --box-shadow-color-progressive-selected: #36c;
+    --box-shadow-color-progressive-selected--hover: #3056a9;
+    --box-shadow-color-progressive-selected--active: #233566;
+    --box-shadow-color-destructive--focus: #36c;
+    --box-shadow-color-inverted: #fff;
+    --box-shadow-color-alpha-base: rgba(0,0,0,0.06);
+    --box-shadow-color-transparent: transparent;
+    --mix-blend-mode-base: normal;
+    --mix-blend-mode-blend: multiply;
+    --background-color-base: #fff;
+    --background-color-base-fixed: #fff;
+    --background-color-neutral: #eaecf0;
+    --background-color-neutral-subtle: #f8f9fa;
+    --background-color-interactive: #eaecf0;
+    --background-color-interactive--hover: #dadde3;
+    --background-color-interactive--active: #c8ccd1;
+    --background-color-interactive-subtle: #f8f9fa;
+    --background-color-interactive-subtle--hover: #eaecf0;
+    --background-color-interactive-subtle--active: #dadde3;
+    --background-color-disabled: #dadde3;
+    --background-color-disabled-subtle: #eaecf0;
+    --background-color-inverted: #101418;
+    --background-color-progressive: #36c;
+    --background-color-progressive--hover: #3056a9;
+    --background-color-progressive--active: #233566;
+    --background-color-progressive--focus: #36c;
+    --background-color-progressive-subtle: #f1f4fd;
+    --background-color-progressive-subtle--hover: #d9e2ff;
+    --background-color-progressive-subtle--active: #b6d4fb;
+    --background-color-destructive: #bf3c2c;
+    --background-color-destructive--hover: #9f3526;
+    --background-color-destructive--active: #612419;
+    --background-color-destructive--focus: #36c;
+    --background-color-destructive-subtle: #ffe9e5;
+    --background-color-destructive-subtle--hover: #ffdad3;
+    --background-color-destructive-subtle--active: #ffc8bd;
+    --background-color-error: #f54739;
+    --background-color-error--hover: #d74032;
+    --background-color-error--active: #bf3c2c;
+    --background-color-error-subtle: #ffe9e5;
+    --background-color-error-subtle--hover: #ffdad3;
+    --background-color-error-subtle--active: #ffc8bd;
+    --background-color-warning-subtle: #fdf2d5;
+    --background-color-success-subtle: #dff2eb;
+    --background-color-notice-subtle: #eaecf0;
+    --background-color-content-added: #a3d3ff;
+    --background-color-content-removed: #ffe49c;
+    --background-color-transparent: transparent;
+    --background-color-backdrop-light: rgba(255,255,255,0.65);
+    --background-color-backdrop-dark: rgba(0,0,0,0.65);
+    --background-color-button-quiet--hover: rgba(0,24,73,0.027);
+    --background-color-button-quiet--active: rgba(0,24,73,0.082);
+    --background-color-input-binary--checked: #36c;
+    --background-color-tab-list-item-framed--hover: rgba(255,255,255,0.3);
+    --background-color-tab-list-item-framed--active: rgba(255,255,255,0.65);
+    --opacity-icon-base: 0.87;
+    --opacity-icon-base--hover: 0.74;
+    --opacity-icon-base--selected: 1;
+    --opacity-icon-base--disabled: 0.51;
+    --opacity-icon-placeholder: 0.51;
+    --opacity-icon-subtle: 0.67;
+    --border-color-base: #a2a9b1;
+    --border-color-emphasized: #202122;
+    --border-color-subtle: #c8ccd1;
+    --border-color-muted: #dadde3;
+    --border-color-interactive: #72777d;
+    --border-color-interactive--hover: #27292d;
+    --border-color-interactive--active: #202122;
+    --border-color-disabled: #c8ccd1;
+    --border-color-inverted: #fff;
+    --border-color-inverted-fixed: #fff;
+    --border-color-progressive: #6485d1;
+    --border-color-progressive--hover: #3056a9;
+    --border-color-progressive--active: #233566;
+    --border-color-progressive--focus: #36c;
+    --border-color-destructive: #f54739;
+    --border-color-destructive--hover: #9f3526;
+    --border-color-destructive--active: #612419;
+    --border-color-destructive--focus: #36c;
+    --border-color-error: #f54739;
+    --border-color-error--hover: #9f3526;
+    --border-color-error--active: #612419;
+    --border-color-warning: #ab7f2a;
+    --border-color-warning--hover: #735421;
+    --border-color-warning--active: #453217;
+    --border-color-success: #099979;
+    --border-color-notice: #72777d;
+    --border-color-content-added: #a3d3ff;
+    --border-color-content-removed: #ffe49c;
+    --border-color-transparent: transparent;
+    --border-color-divider: #a2a9b1;
+    --outline-color-progressive--focus: #36c;
+    --color-link: var(--color-progressive);
+    --color-link--hover: var(--color-progressive--hover);
+    --color-link--active: var(--color-progressive--active);
+    --color-link--focus: var(--color-progressive--focus);
+    --color-link--visited: var(--color-visited);
+    --color-link--visited--hover: var(--color-visited--hover);
+    --color-link--visited--active: var(--color-visited--active);
+    --color-link-red: var(--color-destructive);
+    --color-link-red--hover: var(--color-destructive--hover);
+    --color-link-red--active: var(--color-destructive--active);
+    --color-link-red--focus: var(--color-destructive--focus);
+    --color-link-red--visited: var(--color-destructive--visited);
+    --color-link-red--visited--hover: var(--color-destructive--visited--hover);
+    --color-link-red--visited--active: var(--color-destructive--visited--active);
+    --accent-color-base: #36c;
+    --border-color-input--hover: var(--border-color-interactive);
+    --border-color-input-binary: var(--border-color-interactive);
+    --border-color-input-binary--hover: var(--border-color-progressive--hover);
+    --border-color-input-binary--active: var(--border-color-progressive--active);
+    --border-color-input-binary--focus: var(--border-color-progressive--focus);
+    --border-color-input-binary--checked: var(--border-color-progressive);
+    --color-base--subtle: #54595d;
+    color: var(--color-base,#202122);
+    font-family: sans-serif;
+    --font-size-medium: var(--font-size-small,0.875rem);
+    --line-height-medium: 1.5714285;
+    --line-height-content: 1.5714285;
+    position: relative;
+    z-index: 3;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    gap: 16px;
+    width: 100%;
+    min-height: 3.125rem;
+    background-color: var(--background-color-base,#fff);
+    min-width: 18.75em;
+    max-width: 99.75rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    box-sizing: border-box;
+    </style>
+    
+    
+</head>
+<body>
+    <img class="mw-logo-wordmark" alt="Wikipedia" src="/static/images/mobile/copyright/wikipedia-wordmark-en.svg" style="width: 7.5em; height: 1.125em;">
+    
+    <table border="1" width="100%">
+        <tr>
+            <td colspan="5" align="center">
+               <span class="mw-page-title-main">HTML</span>
+               
+            </td>
+        </tr>
+
+        <!-- Fila 2: Menú lateral, contenido y panel derecho -->
+        <tr>
+            <!-- Menú lateral -->
+            <td rowspan="3" width="20%" valign="top">
+              <div id="vector-toc" class="vector-toc vector-pinnable-element">
+	<div class="vector-pinnable-header vector-toc-pinnable-header vector-pinnable-header-pinned" data-feature-name="toc-pinned" data-pinnable-element-id="vector-toc">
+	<h2 class="vector-pinnable-header-label">Contenidos</h2>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-toc.pin">mover a la barra lateral</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-toc.unpin">ocultar</button>
+</div>
+
+
+	<ul class="vector-toc-contents" id="mw-panel-toc-list">
+		<li id="toc-mw-content-text" class="vector-toc-list-item vector-toc-level-1 vector-toc-level-1-active vector-toc-list-item-active">
+			<a href="#" class="vector-toc-link">
+				<div class="vector-toc-text">Inicio</div>
+			</a>
+		</li>
+		<li id="toc-Primeras_especificaciones_de_HTML" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Primeras_especificaciones_de_HTML">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">1</span>
+				<span>Primeras especificaciones de HTML</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Primeras_especificaciones_de_HTML-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Marcador_HTML" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Marcador_HTML">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">2</span>
+				<span>Marcador HTML</span>
+			</div>
+		</a>
+		
+			<button aria-controls="toc-Marcador_HTML-sublist" class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-toc-toggle" aria-expanded="true">
+				<span class="vector-icon mw-ui-icon-wikimedia-expand"></span>
+				<span>Alternar subsección Marcador HTML</span>
+			</button>
+		
+		<ul id="toc-Marcador_HTML-sublist" class="vector-toc-list">
+			<li id="toc-Elementos" class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Elementos">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">2.1</span>
+					<span>Elementos</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Elementos-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+		<li id="toc-Atributos" class="vector-toc-list-item vector-toc-level-2">
+			<a class="vector-toc-link" href="#Atributos">
+				<div class="vector-toc-text">
+					<span class="vector-toc-numb">2.2</span>
+					<span>Atributos</span>
+				</div>
+			</a>
+			
+			<ul id="toc-Atributos-sublist" class="vector-toc-list">
+			</ul>
+		</li>
+	</ul>
+	</li>
+	<li id="toc-Etiquetas_HTML_básicas" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Etiquetas_HTML_básicas">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">3</span>
+				<span>Etiquetas HTML básicas</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Etiquetas_HTML_básicas-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Nociones_básicas_de_HTML" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Nociones_básicas_de_HTML">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">4</span>
+				<span>Nociones básicas de HTML</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Nociones_básicas_de_HTML-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Editores_de_textos" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Editores_de_textos">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">5</span>
+				<span>Editores de textos</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Editores_de_textos-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Aprender_HTML_analizando_páginas_reales" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Aprender_HTML_analizando_páginas_reales">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">6</span>
+				<span>Aprender HTML analizando páginas reales</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Aprender_HTML_analizando_páginas_reales-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Historia_del_estándar" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Historia_del_estándar">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">7</span>
+				<span>Historia del estándar</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Historia_del_estándar-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Accesibilidad_web" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Accesibilidad_web">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">8</span>
+				<span>Accesibilidad web</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Accesibilidad_web-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Entidades_HTML" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Entidades_HTML">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">9</span>
+				<span>Entidades HTML</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Entidades_HTML-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Véase_también" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Véase_también">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">10</span>
+				<span>Véase también</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Véase_también-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Referencias" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Referencias">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">11</span>
+				<span>Referencias</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Referencias-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Bibliografía" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Bibliografía">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">12</span>
+				<span>Bibliografía</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Bibliografía-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+	<li id="toc-Enlaces_externos" class="vector-toc-list-item vector-toc-level-1 vector-toc-list-item-expanded">
+		<a class="vector-toc-link" href="#Enlaces_externos">
+			<div class="vector-toc-text">
+				<span class="vector-toc-numb">13</span>
+				<span>Enlaces externos</span>
+			</div>
+		</a>
+		
+		<ul id="toc-Enlaces_externos-sublist" class="vector-toc-list">
+		</ul>
+	</li>
+</ul>
+</div>
+            </td>
+            <!-- Contenido principal -->
+            <td colspan="3" valign="top">
+                
+                <table border="1" align="right" width="200">
+                    <tr>
+                      <tbody>
+                        <tr>
+                            <th colspan="3" style="text-align:center; background-color:#DCEAEC;">HTML</th>
+                        </tr>
+                        <tr>
+                            <td colspan="3" style="text-align:center;">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/HTML_file_type_mimetype_icon.png/250px-HTML_file_type_mimetype_icon.png" width="250" alt="Icono HTML">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3" style="text-align:center;">
+                                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/250px-HTML5_logo_and_wordmark.svg.png" width="200" alt="Logo HTML5">
+                            </td>
+                        </tr>
+                        <tr>
+                            <th colspan="3" style="text-align:center; background-color:#DCEAEC;">Desarrollador</th>
+                        </tr>
+                        <tr>
+                            <td colspan="3" style="text-align:center;">
+                                World Wide Web Consortium, Grupo de Trabajo de Ingeniería de Internet, Web Hypertext Application Technology Working Group
+                            </td>
+                        </tr>
+                        <tr>
+                            <td colspan="3" style="text-align:center;">
+                                <i><a href="https://www.w3.org/html/">https://www.w3.org/html/</a> y 
+                                <a href="https://html.spec.whatwg.org/multipage/">https://html.spec.whatwg.org/multipage/</a></i>
+                            </td>
+                        </tr>
+                        <tr>
+                            <th colspan="3" style="text-align:center; background-color:#DCEAEC;">Información general</th>
+                        </tr>
+                        <tr>
+                            <th style="text-align:left;">Extensión de archivo</th>
+                            <td colspan="2">htm y html</td>
+                        </tr>
+                        <tr>
+                            <th style="text-align:left;">Tipo de MIME</th>
+                            <td colspan="2">text/html</td>
+                        </tr>
+                        <tr>
+                            <th style="text-align:left;">Lanzamiento inicial</th>
+                            <td colspan="2">1993</td>
+                        </tr>
+                        <tr>
+                            <th style="text-align:left;">Última versión</th>
+                            <td colspan="2"><a href="https://html.spec.whatwg.org/multipage/">Living Standard</a></td>
+                        </tr>
+                        <tr>
+                            <th style="text-align:left;">Tipo de formato</th>
+                            <td colspan="2">Lenguaje de marcado</td>
+                        </tr>
+                        <tr>
+                            <th style="text-align:left;">Extendido de</th>
+                            <td colspan="2">SGML</td>
+                        </tr>
+                        <tr>
+                            <th style="text-align:left;">Extendido a</th>
+                            <td colspan="2">XHTML</td>
+                        </tr>
+                        <tr>
+                            <th style="text-align:left;">Formato abierto</th>
+                            <td colspan="2">Sí</td>
+                        </tr>
+                    </tbody>
+                    </tr>
+                </table>
+
+                <p><b>HTML</b>, acrónimo en inglés de <i><b>HyperText Markup Language</b></i> («lenguaje de marcado de hipertexto»), hace referencia al <a href="/wiki/Lenguaje_de_marcado" title="Lenguaje de marcado">lenguaje de marcado</a> utilizado en la creación de <a href="/wiki/P%C3%A1gina_web" title="Página web">páginas web</a>. Este estándar que sirve de referencia del software que interactúa con la elaboración de páginas web en sus diferentes versiones. Define una estructura básica y un código (denominado código HTML) para la presentación de contenido de una página web, que incluye texto, imágenes, videos, juegos, entre otros elementos. Este estándar es gestionado por el <i><a href="/wiki/World_Wide_Web_Consortium" title="World Wide Web Consortium">World Wide Web Consortium</a></i> (W3C) o Consorcio WWW, una organización dedicada a la estandarización de la mayoría de las tecnologías asociadas a la web, especialmente en lo relacionado con su escritura e interpretación. HTML se considera el lenguaje web más importante y su invención crucial para el surgimiento, desarrollo y expansión de la <a href="/wiki/World_Wide_Web" title="World Wide Web">World Wide Web</a> (WWW). Es el estándar que prevalece en la visualización de páginas web y es adoptado por todos los navegadores actuales.<sup id="cite_ref-1" class="mw-references reference separada"><a href="#cite_note-1"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup>​
+                </p>
+            <!-- Panel derecho: opciones de apariencia -->
+            <td width="15%" valign="top">
+                <h3>Apariencia</h3>
+
+                <b>Texto</b><br>
+                <input type="radio" name="texto" value="pequeño"> Pequeño<br>
+                <input type="radio" name="texto" value="estandar" checked> Estándar<br>
+                <input type="radio" name="texto" value="grande"> Grande<br><br>
+
+                <b>Anchura</b><br>
+                <input type="radio" name="anchura" value="estandar" checked> Estándar<br>
+                <input type="radio" name="anchura" value="ancho"> Ancho<br><br>
+
+                <b>Color</b><br>
+                <input type="radio" name="color" value="automatico" checked> Automático<br>
+                <input type="radio" name="color" value="claro"> Claro<br>
+                <input type="radio" name="color" value="oscuro"> Oscuro<br>
+            </td>
+        </tr>
+
+        <!-- Fila 3: referencia -->
+        <tr>
+            <td colspan="4" valign="top">
+             <div class="mw-heading mw-heading2"><h2 id="Referencias">Referencias</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Elemento_HTML&amp;action=edit&amp;section=6" title="Editar sección: Referencias"><span>editar</span></a><span class="mw-editsection-bracket">]</span></span></div>
+             <div class="listaref" style="list-style-type: decimal;"><ol class="references">
+<li id="cite_note-W3C_Current_DOM_version-2"><span class="mw-cite-backlink"><a href="#cite_ref-W3C_Current_DOM_version_2-0" aria-label="Volver arriba" title="Volver arriba">↑</a></span> <span class="reference-text"><cite class="web"></cite><span class="citation web"><a rel="nofollow" class="external text" href="http://www.w3.org/TR/dom">«Document Object Model (DOM) Current Version»</a>. <a href="/wiki/W3C" class="mw-redirect" title="W3C">W3C</a>. 26 de julio de 2016.</span><span title="ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fes.wikipedia.org%3AElemento+HTML&amp;rft.btitle=Document+Object+Model+%28DOM%29+Current+Version&amp;rft.date=26+de+julio+de+2016&amp;rft.genre=book&amp;rft.pub=W3C&amp;rft_id=http%3A%2F%2Fwww.w3.org%2FTR%2Fdom&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook" class="Z3988"><span style="display:none;">&nbsp;</span></span></span>
+</li>
+<li id="cite_note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3" aria-label="Volver arriba" title="Volver arriba">↑</a></span> <span class="reference-text"><cite class="web"></cite><span class="citation web"><a rel="nofollow" class="external text" href="http://www.w3.org/TR/CSS2/conform.html#doctree">«Definitions – Document tree»</a>. <i>Cascading Style Sheets Level 2 Revision 1 (CSS 2.1) Specification</i>. <a href="/wiki/W3C" class="mw-redirect" title="W3C">W3C</a>. 7 de junio de 2011. "§ 3 Conformance: Requirements and Recommendations".</span><span title="ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fes.wikipedia.org%3AElemento+HTML&amp;rft.atitle=Definitions+%E2%80%93+Document+tree&amp;rft.date=7+de+junio+de+2011&amp;rft.genre=article&amp;rft.jtitle=Cascading+Style+Sheets+Level+2+Revision+1+%28CSS+2.1%29+Specification&amp;rft.pages=%22%C2%A7-3+Conformance%3A+Requirements+and+Recommendations%22&amp;rft.pub=W3C&amp;rft_id=http%3A%2F%2Fwww.w3.org%2FTR%2FCSS2%2Fconform.html%23doctree&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal" class="Z3988"><span style="display:none;">&nbsp;</span></span></span>
+</li>
+<li id="cite_note-4"><span class="mw-cite-backlink"><a href="#cite_ref-4" aria-label="Volver arriba" title="Volver arriba">↑</a></span> <span class="reference-text"><a href="/wiki/Document_Object_Model" title="Document Object Model">Document Object Model</a> is now a formalized specification by the <a href="/wiki/W3C" class="mw-redirect" title="W3C">W3C</a>.<sup id="cite_ref-W3C_Current_DOM_version_2-0" class="mw-references reference separada"><a href="#cite_note-W3C_Current_DOM_version-2"><span class="cite-bracket">[</span>1<span class="cite-bracket">]</span></a></sup>​ It defines <div class="plainlinks noprint hlist" style="font-style: italic;">
+<ul><li>Módulo an interface to&nbsp;(<a href="/w/index.php?title=M%C3%B3dulo:An_interface_to&amp;action=edit&amp;redlink=1" class="new" title="Módulo:An interface to (aún no redactado)">código</a></li>
+<li><span class="plainlinks"><a class="external text" href="https://es.wikipedia.org/w/index.php?title=M%C3%B3dulo:An_interface_to/doc&amp;action=edit&amp;redlink=1&amp;preload=Plantilla%3ADocumentaci%C3%B3n%2Fprecarga+m%C3%B3dulo"><span style="color: #BA0000;" title="Módulo:an interface to/doc (aún no existe)">doc</span></a></span></li>
+<li><a href="/w/index.php?title=M%C3%B3dulo_discusi%C3%B3n:An_interface_to&amp;action=edit&amp;redlink=1" class="new" title="Módulo discusión:An interface to (aún no redactado)">discusión</a></li>
+<li><b> <span class="plainlinks"><a class="external text" href="https://es.wikipedia.org/w/index.php?title=M%C3%B3dulo:An_interface_to/tests&amp;action=edit&amp;redlink=1&amp;preload=Plantilla%3ADocumentaci%C3%B3n%2Fprecarga+m%C3%B3dulo+tests"><span style="color: #BA0000;" title="Módulo:an interface to/tests (aún no existe)">tests</span></a></span></b></li>
+<li><span class="plainlinks"><a class="external text" href="https://es.wikipedia.org/w/index.php?title=M%C3%B3dulo_discusi%C3%B3n:An_interface_to/tests&amp;action=edit&amp;redlink=1&amp;preload=Plantilla%3ADocumentaci%C3%B3n%2Fprecarga+m%C3%B3dulo+comprobar+tests"><span style="color: #BA0000;" title="Módulo discusión:an interface to/tests (aún no existe)">comprobar tests</span></a></span></li>
+<li><a href="/wiki/Especial:P%C3%A1ginasPorPrefijo/M%C3%B3dulo:an_interface_to" title="Especial:PáginasPorPrefijo/Módulo:an interface to">subpáginas</a></li>
+<li><a class="external text" href="https://es.wikipedia.org/w/index.php?title=Especial:WhatLinksHere/:M%C3%B3dulo:an_interface_to&amp;limit=999">enlaces</a>)</li></ul>
+</div> this internal model, rather than the internal model itself. Early web browsers used their own internal representation that bore little relation to the DOM. The term "document tree" has also been applied.<sup id="cite_ref-3" class="mw-references reference separada"><a href="#cite_note-3"><span class="cite-bracket">[</span>2<span class="cite-bracket">]</span></a></sup>​ However for the purpose here, of explaining the difference between a document and a parsed model, it is convenient to use the term DOM throughout.</span>
+</li>
+<li id="cite_note-HTML401_Elements-5"><span class="mw-cite-backlink"><a href="#cite_ref-HTML401_Elements_5-0" aria-label="Volver arriba" title="Volver arriba">↑</a></span> <span class="reference-text"><cite class="web"></cite><span class="citation web"><a rel="nofollow" class="external text" href="http://www.w3.org/TR/1999/REC-html401-19991224/intro/sgmltut.html#h-3.2.1">«§ 3 On SGML and HTML»</a>. <i>HTML 4.01 Specification</i>. <a href="/wiki/W3C" class="mw-redirect" title="W3C">W3C</a>. 24 de diciembre de 1999. "§ 3.2.1 Elements".</span><span title="ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fes.wikipedia.org%3AElemento+HTML&amp;rft.atitle=%C2%A7%26thinsp%3B3+On+SGML+and+HTML&amp;rft.date=24+de+diciembre+de+1999&amp;rft.genre=article&amp;rft.jtitle=HTML+4.01+Specification&amp;rft.pages=%22%C2%A7-3.2.1+Elements%22&amp;rft.pub=W3C&amp;rft_id=http%3A%2F%2Fwww.w3.org%2FTR%2F1999%2FREC-html401-19991224%2Fintro%2Fsgmltut.html%23h-3.2.1&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal" class="Z3988"><span style="display:none;">&nbsp;</span></span></span>
+</li>
+<li id="cite_note-6"><span class="mw-cite-backlink"><a href="#cite_ref-6" aria-label="Volver arriba" title="Volver arriba">↑</a></span> <span class="reference-text"><cite class="web"></cite><span class="citation web"><a rel="nofollow" class="external text" href="http://www.w3.org/TR/1999/REC-html401-19991224/intro/sgmltut.html">«§ 3 On SGML and HTML»</a>. <i>HTML 4.01 Specification</i>. <a href="/wiki/W3C" class="mw-redirect" title="W3C">W3C</a>. 24 de diciembre de 1999. "§ 3.1 Introduction to SGML".</span><span title="ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fes.wikipedia.org%3AElemento+HTML&amp;rft.atitle=%C2%A7%26thinsp%3B3+On+SGML+and+HTML&amp;rft.date=24+de+diciembre+de+1999&amp;rft.genre=article&amp;rft.jtitle=HTML+4.01+Specification&amp;rft.pages=%22%C2%A7-3.1+Introduction+to+SGML%22&amp;rft.pub=W3C&amp;rft_id=http%3A%2F%2Fwww.w3.org%2FTR%2F1999%2FREC-html401-19991224%2Fintro%2Fsgmltut.html&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal" class="Z3988"><span style="display:none;">&nbsp;</span></span></span>
+</li>
+<li id="cite_note-W3C,_HTML_401_DTD-7"><span class="mw-cite-backlink"><a href="#cite_ref-W3C,_HTML_401_DTD_7-0" aria-label="Volver arriba" title="Volver arriba">↑</a></span> <span class="reference-text"><cite class="web"></cite><span class="citation web"><a rel="nofollow" class="external text" href="http://www.w3.org/TR/1999/REC-html401-19991224/sgml/dtd.html">«HTML 4.01, § 21, Document Type Definition»</a>. <a href="/wiki/W3C" class="mw-redirect" title="W3C">W3C</a>. 24 de diciembre de 1999.</span><span title="ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fes.wikipedia.org%3AElemento+HTML&amp;rft.btitle=HTML+4.01%2C+%C2%A7%26thinsp%3B21%2C+Document+Type+Definition&amp;rft.date=24+de+diciembre+de+1999&amp;rft.genre=book&amp;rft.pub=W3C&amp;rft_id=http%3A%2F%2Fwww.w3.org%2FTR%2F1999%2FREC-html401-19991224%2Fsgml%2Fdtd.html&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Abook" class="Z3988"><span style="display:none;">&nbsp;</span></span></span>
+</li>
+<li id="cite_note-whatwg-syntax-tag-omission-8"><span class="mw-cite-backlink"><a href="#cite_ref-whatwg-syntax-tag-omission_8-0" aria-label="Volver arriba" title="Volver arriba">↑</a></span> <span class="reference-text"><cite class="web"></cite><span class="citation web"><a rel="nofollow" class="external text" href="https://html.spec.whatwg.org/multipage/syntax.html#syntax-tag-omission">«HTML Standard § Optional tags»</a>. <i>WHATWG</i><span class="reference-accessdate">. Consultado el 22 de marzo de 2019</span>.</span><span title="ctx_ver=Z39.88-2004&amp;rfr_id=info%3Asid%2Fes.wikipedia.org%3AElemento+HTML&amp;rft.atitle=HTML+Standard+%C2%A7+Optional+tags&amp;rft.genre=article&amp;rft.jtitle=WHATWG&amp;rft_id=https%3A%2F%2Fhtml.spec.whatwg.org%2Fmultipage%2Fsyntax.html%23syntax-tag-omission&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Ajournal" class="Z3988"><span style="display:none;">&nbsp;</span></span></span>
+</li>
+</ol></div>
+            </td>
+        </tr>
+        <!-- Fila 4: enlaces externos -->
+        <tr>
+            <td colspan="5" align="center">
+              <div class="mw-heading mw-heading2"><h2 id="Enlaces_externos">Enlaces externos</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Elemento_HTML&amp;action=edit&amp;section=8" title="Editar sección: Enlaces externos"><span>editar</span></a><span class="mw-editsection-bracket">]</span></span></div>
+               <li>HTML 4.01 (Dec 24, 1999): <a rel="nofollow" class="external text" href="http://www.w3.org/TR/html401/index/elements.html">elementos</a> y <a rel="nofollow" class="external text" href="http://www.w3.org/TR/html401/index/attributes.html">atributos</a></li>
+               <li>HTML5 (Oct 28, 2014): <a rel="nofollow" class="external text" href="http://www.w3.org/TR/html5/index.html">elementos y atributos</a></li>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
